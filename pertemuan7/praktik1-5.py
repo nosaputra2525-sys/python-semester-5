@@ -1,10 +1,5 @@
 """Jawaban Soal Praktik 1-5: Modul Pemrograman Python (Program Studi Sistem Informasi).
 
-Soal 6 (pre-commit) terdapat pada berkas .pre-commit-config.yaml.
-
-Cara menjalankan:
-    python praktik.py            -> menjalankan demonstrasi Soal 1, 2, 3, 5
-    python praktik.py test       -> menjalankan unit test Soal 4
 """
 
 import csv
