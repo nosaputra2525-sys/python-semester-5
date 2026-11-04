@@ -1,0 +1,17 @@
+print("=== PROGRAM BIODATA ===")
+
+npm = input("NPM     : ")
+nama = input("Nama    : ")
+kelas = input("Kelas   : ")
+jurusan = input("Jurusan : ")
+alamat = input("Alamat  : ")
+hobby = input("Hobby   : ")
+
+print()
+print("=== BIODATA ANDA ===")
+print(f"NPM     : {npm}")
+print(f"Nama    : {nama}")
+print(f"Kelas   : {kelas}")
+print(f"Jurusan : {jurusan}")
+print(f"Alamat  : {alamat}")
+print(f"Hobby   : {hobby}")

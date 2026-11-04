@@ -1,4 +1,3 @@
-
 import statistics
 
 
@@ -11,7 +10,7 @@ def hitung_statistik(data):
         "median": statistics.median(data),
         "modus": statistics.multimode(data),
         "rentang": max(data) - min(data),
-        "simpangan_baku": statistics.pstdev(data)
+        "simpangan_baku": statistics.pstdev(data),
     }
 
     return hasil

@@ -1,4 +1,3 @@
-
 def tampilkan_data(data):
     if not data:
         print("Belum ada data mahasiswa")

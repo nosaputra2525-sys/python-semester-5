@@ -1,6 +1,6 @@
+import json
 
 import requests
-import json
 
 
 def ambil_data_api():
@@ -20,21 +20,17 @@ def analisis_data(data):
     hasil = []
 
     for item in data:
-        hasil.append({
-            "id": item["id"],
-            "judul": item["title"],
-            "panjang_judul": len(item["title"])
-        })
+        hasil.append(
+            {
+                "id": item["id"],
+                "judul": item["title"],
+                "panjang_judul": len(item["title"]),
+            }
+        )
 
-    hasil = [
-        item for item in hasil
-        if item["panjang_judul"] > 50
-    ]
+    hasil = [item for item in hasil if item["panjang_judul"] > 50]
 
-    hasil.sort(
-        key=lambda item: item["panjang_judul"],
-        reverse=True
-    )
+    hasil.sort(key=lambda item: item["panjang_judul"], reverse=True)
 
     return hasil
 

@@ -1,4 +1,3 @@
-
 def hitung_ipk(nilai):
     if not nilai:
         return 0
@@ -22,9 +21,4 @@ def konversi_nilai_huruf(nilai):
 def generate_transkrip(mahasiswa, nilai):
     ipk = hitung_ipk(nilai)
 
-    return {
-        "nama": mahasiswa,
-        "nilai": nilai,
-        "ipk": round(ipk, 2)
-    }
-
+    return {"nama": mahasiswa, "nilai": nilai, "ipk": round(ipk, 2)}

@@ -1,4 +1,3 @@
-
 def validasi_data(data, schema, *args, **kwargs):
     errors = []
 
@@ -19,8 +18,7 @@ def validasi_data(data, schema, *args, **kwargs):
 
         if not isinstance(value, expected_type):
             errors.append(
-                f"Field '{field}' harus bertipe "
-                f"{expected_type.__name__}"
+                f"Field '{field}' harus bertipe " f"{expected_type.__name__}"
             )
 
     for arg in args:
@@ -29,21 +27,15 @@ def validasi_data(data, schema, *args, **kwargs):
     return len(errors) == 0, errors
 
 
-data_mahasiswa = {
-    "nama": "Oja",
-    "umur": "dua puluh"
-}
+data_mahasiswa = {"nama": "Oja", "umur": "dua puluh"}
 
-schema_mahasiswa = {
-    "nama": str,
-    "umur": int
-}
+schema_mahasiswa = {"nama": str, "umur": int}
 
 valid, errors = validasi_data(
     data_mahasiswa,
     schema_mahasiswa,
     "Pemeriksaan mahasiswa",
-    required_fields=["nama", "umur"]
+    required_fields=["nama", "umur"],
 )
 
 print("Data valid:", valid)

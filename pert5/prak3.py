@@ -1,8 +1,7 @@
-
 from utilitas_akademik import (
+    generate_transkrip,
     hitung_ipk,
     konversi_nilai_huruf,
-    generate_transkrip
 )
 
 nama = "Oja"

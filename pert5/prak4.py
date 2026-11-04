@@ -1,7 +1,6 @@
-
 from sistem_informasi.service.mahasiswa_service import (
     tambah_mahasiswa,
-    tampilkan_semua
+    tampilkan_semua,
 )
 from sistem_informasi.utils.format_data import tampilkan_data
 
