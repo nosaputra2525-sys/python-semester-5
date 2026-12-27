@@ -1,0 +1,20 @@
+[
+    {
+        "NIM": "23001",
+        "Nama": "Budi",
+        "Jurusan": "Sistem Informasi",
+        "Angkatan": "2023"
+    },
+    {
+        "NIM": "23002",
+        "Nama": "Siti",
+        "Jurusan": "Informatika",
+        "Angkatan": "2023"
+    },
+    {
+        "NIM": "23003",
+        "Nama": "Andi",
+        "Jurusan": "Sistem Informasi",
+        "Angkatan": "2023"
+    }
+]

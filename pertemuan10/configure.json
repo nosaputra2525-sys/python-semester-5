@@ -1,0 +1,6 @@
+{
+    "app_name": "Sistem Informasi",
+    "debug": false,
+    "max_users": 200,
+    "database": "localhost"
+}
